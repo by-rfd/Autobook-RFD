@@ -1,0 +1,6 @@
+{
+  "name": "AutoBook Studio",
+  "description": "Layout Isi & Cover Buku Otomatis 100% Client-Side: F4 Cut & Stack Imposition dan Cover Cetak A3+ dengan Tanda Potong & Lipat Presisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
